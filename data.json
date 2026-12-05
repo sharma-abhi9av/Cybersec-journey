@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:59:47Z",
+  "generated_at": "2026-12-05T23:41:41Z",
   "experience": {
     "rank": "Professional",
     "level": 59,
@@ -12,7 +12,7 @@
     "username": "0xMikey",
     "user_owns": 45,
     "system_owns": 42,
-    "points": 117,
+    "points": 93,
     "user_bloods": 0,
     "system_bloods": 0
   },
@@ -88,16 +88,16 @@
       {
         "name": "SOOBIKv2",
         "rank": "Omniscient",
-        "points": 2122,
-        "root_owns": 83,
-        "user_owns": 83,
+        "points": 2107,
+        "root_owns": 84,
+        "user_owns": 84,
         "country": "FR",
         "is_captain": false
       },
       {
         "name": "knockingd00r",
         "rank": "Pro Hacker",
-        "points": 757,
+        "points": 611,
         "root_owns": 79,
         "user_owns": 87,
         "country": "MA",
@@ -106,27 +106,18 @@
       {
         "name": "ANameNotMine",
         "rank": "Pro Hacker",
-        "points": 558,
-        "root_owns": 140,
-        "user_owns": 152,
+        "points": 549,
+        "root_owns": 141,
+        "user_owns": 153,
         "country": "HR",
         "is_captain": false
       },
       {
         "name": "fuelandfire",
         "rank": "Pro Hacker",
-        "points": 500,
+        "points": 463,
         "root_owns": 105,
-        "user_owns": 106,
-        "country": "IQ",
-        "is_captain": false
-      },
-      {
-        "name": "CyberKareem",
-        "rank": "Pro Hacker",
-        "points": 267,
-        "root_owns": 191,
-        "user_owns": 204,
+        "user_owns": 107,
         "country": "IQ",
         "is_captain": false
       },
@@ -149,9 +140,18 @@
         "is_captain": false
       },
       {
+        "name": "CyberKareem",
+        "rank": "Pro Hacker",
+        "points": 211,
+        "root_owns": 191,
+        "user_owns": 204,
+        "country": "IQ",
+        "is_captain": false
+      },
+      {
         "name": "w3nch",
         "rank": "Pro Hacker",
-        "points": 168,
+        "points": 138,
         "root_owns": 57,
         "user_owns": 60,
         "country": "IN",
@@ -160,7 +160,7 @@
       {
         "name": "0xMikey",
         "rank": "Pro Hacker",
-        "points": 117,
+        "points": 93,
         "root_owns": 42,
         "user_owns": 45,
         "country": "IN",
@@ -169,7 +169,7 @@
       {
         "name": "b3st1m0s",
         "rank": "Hacker",
-        "points": 97,
+        "points": 75,
         "root_owns": 42,
         "user_owns": 44,
         "country": "GR",
@@ -196,7 +196,7 @@
       {
         "name": "kincurio",
         "rank": "Hacker",
-        "points": 12,
+        "points": 9,
         "root_owns": 11,
         "user_owns": 14,
         "country": "IN",
