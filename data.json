@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:14:35Z",
+  "generated_at": "2026-12-06T14:59:40Z",
   "experience": {
     "rank": "Professional",
     "level": 59,
@@ -115,8 +115,8 @@
       {
         "name": "fuelandfire",
         "rank": "Pro Hacker",
-        "points": 463,
-        "root_owns": 105,
+        "points": 492,
+        "root_owns": 106,
         "user_owns": 107,
         "country": "IQ",
         "is_captain": false
